@@ -1,0 +1,3 @@
+nome = "Yasmin"
+
+print(nome)
